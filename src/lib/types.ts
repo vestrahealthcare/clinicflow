@@ -118,7 +118,7 @@ export interface RoomFollowup {
 
 /** The three things a room can send to the front desk. */
 export type FrontDeskKind = "followup" | "school_note" | "fd_other";
-export type FollowupReason = "weight_check" | "asthma" | "medication_fu" | "wcc" | "generic";
+export type FollowupReason = "weight_check" | "asthma" | "medication_fu" | "adhd" | "wcc" | "generic";
 
 /** A patient who checked out and is back in the waiting room until "Pt departed". */
 export interface Checkout {

@@ -197,10 +197,14 @@ export const FOLLOWUP_TIMEFRAMES: { key: "1_week" | "2_months" | "3_months" | "6
   { key: "6_months", label: "6 months" },
   { key: "other", label: "Other" }
 ];
-export const FOLLOWUP_REASONS: { key: "weight_check" | "asthma" | "medication_fu" | "wcc" | "generic"; label: string }[] = [
+export const FOLLOWUP_REASONS: {
+  key: "weight_check" | "asthma" | "medication_fu" | "adhd" | "wcc" | "generic";
+  label: string;
+}[] = [
   { key: "weight_check", label: "Weight check" },
   { key: "asthma", label: "Asthma" },
   { key: "medication_fu", label: "Medication f/u" },
+  { key: "adhd", label: "ADHD F/U" },
   { key: "wcc", label: "WCC" },
   { key: "generic", label: "Generic" }
 ];
